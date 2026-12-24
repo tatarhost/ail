@@ -2,7 +2,7 @@ name: Build AIL Phone APK
 
 on:
   push:
-    branches: [ "android-app" ]
+    branches: [ "main", "android-app" ]
   workflow_dispatch:
 
 permissions:
